@@ -1,0 +1,17 @@
+
+ORDER_STATE
+| From State | To State | Trigger | Validation Required |
+|------------|----------|---------|---------------------|
+| CREATED | ORDER_PENDING and PAYMENT_PENDING | Order submitted | Items available |
+| CREATED or ORDER_PENDING or PREPARING | CANCELLED | Customer cancels | None |
+| PAYMENT_PENDING | PAYMENT_CONFIRMED | Payment received | Payment ID exists |
+| PAYMENT_PENDING | CANCELLED | Timeout or request | None |
+| ORDER_CONFIRMED | PREPARING | Kitchen starts | None |
+| PAYMENT_CONFIRMED | CANCELLED | Staff cancels | Refund initiated |
+| PREPARING | READY_FOR_PICKUP | Food ready | None |
+| PREPARING | CANCELLED | Emergency cancel | Refund initiated |
+| READY_FOR_PICKUP and PAYMENT_CONFIRMED | FULFILLED | Customer collects | None |
+| READY_FOR_PICKUP | CANCELLED | Customer no-show | Refund logic |
+| FULFILLED | REFUNDED | Issue reported | Reason required |
+| * (any paid state) | REFUNDED | Refund request | Payment ID exists |
+

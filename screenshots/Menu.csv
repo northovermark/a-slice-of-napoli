@@ -1,0 +1,137 @@
+category,Name,Price,Description
+Breakfast/Gourmet Wraps,"HAM, CHEESE, TOMATO  TOASTIE",$8,
+Breakfast/Gourmet Wraps,Banana Bread,$6,
+Breakfast/Gourmet Wraps,Plain Croissant,$5,
+Breakfast/Gourmet Wraps,Ham and Cheese Croissant,$8,
+Breakfast/Gourmet Wraps,Egg on Toast : (Breakfast Only),$10,"Toasted Sourdough, choice of poached, fried, or scrambled"
+Breakfast/Gourmet Wraps,Egg Benedict : (Breakfast Only),$19.90,"2 poached eggs, sauteed spinach, and hollandaise sauce"
+Breakfast/Gourmet Wraps,Napoli's big breakfast,$21.90,"Eggs your way, Grilled bacon, tomato, hashbrown, baked beans, chorizo, and mushrooms on sourdough"
+Breakfast/Gourmet Wraps,Smashed Avo,$19.90,"Smashed avo, cherry tomato, crumbled feta, dukkah, and poached egg on sourdough"
+Breakfast/Gourmet Wraps,French Toast,$18.90,"Brioche french toast, mixed berries, mascarpone, maple syrup"
+Breakfast/Gourmet Wraps,Acai Bowl,$16.90,"Acai, banana, mixed berries, granola, coconut flakes, honey"
+Breakfast/Gourmet Wraps,Chicken Caesar Wrap,$17,"Grilled chicken, cos, bacon, parmesan, croutons, caesar dressing"
+Breakfast/Gourmet Wraps,Steak Wrap,$18,"Grilled steak, mixed leaves, tomato, onion, cheese, BBQ sauce"
+Breakfast/Gourmet Wraps,Veggie Wrap,$15,"Falafel, hummus, tabouleh, lettuce, tomato, cucumber"
+Breakfast/Gourmet Wraps,Add On: Mushrooms,$3,
+Breakfast/Gourmet Wraps,Add On: Grilled Tomato,$3,
+Breakfast/Gourmet Wraps,Add On: Avocado,$3,
+Breakfast/Gourmet Wraps,Add On: Haloumi Cheese,$3,
+Breakfast/Gourmet Wraps,Add On: Hash Brown,$3,
+Breakfast/Gourmet Wraps,Add On: Bacon,$4,
+Breakfast/Gourmet Wraps,Add On: Chorizo Sausage,$4,
+Breakfast/Gourmet Wraps,Add On: Extra Egg,$3,"Poached, fried or scrambled"
+Breakfast/Gourmet Wraps,Add On: Smoked Salmon,$5,
+Breakfast/Gourmet Wraps,Add On: Halloumi,$4,
+Breakfast/Gourmet Wraps,Add On: Rocket & Salami,$4,
+beverage,Espresso,$4,
+beverage,Macchiato,$4,
+beverage,Long Black,$4.50,
+beverage,Piccolo Latte,$4.50,
+beverage,Flat White,$5,
+beverage,Latte,$5,
+beverage,Cappuccino,$5,
+beverage,Mocha,$5.50,
+beverage,Hot Chocolate,$5.50,
+beverage,Chai Latte,$5.50,
+beverage,Matcha Latte,$6,
+beverage,Turmeric Latte,$6,
+beverage,Dirty Chai,$6,
+beverage,Iced Coffee,$7,
+beverage,Iced Latte,$7,
+beverage,Iced Chocolate,$7,
+beverage,Iced Matcha Latte,$7.50,
+beverage,Smoothie,$9,"Mixed berry, mango, or green"
+beverage,Fresh Orange Juice,$7,
+beverage,Sparkling Water 750ml,$5,
+beverage,Still Water 750ml,$5,
+beverage,Soft Drink,$4,"Coke, Coke Zero, Sprite, Fanta"
+beverage,Juice,$5,"Apple, orange, cranberry"
+Lunch,Margherita Pizza,$19,"Tomato, mozzarella, fresh basil"
+Lunch,Napoli Pizza,$22,"Tomato, mozzarella, anchovies, olives, capers"
+Lunch,Prosciutto Pizza,$24,"Tomato, mozzarella, prosciutto, rocket, shaved parmesan"
+Lunch,Diavola Pizza,$23,"Tomato, mozzarella, spicy salami, fresh chilli"
+Lunch,Vegetariana Pizza,$22,"Tomato, mozzarella, capsicum, eggplant, zucchini, olives"
+Lunch,Quattro Formaggi Pizza,$23,"Mozzarella, gorgonzola, parmesan, ricotta"
+Lunch,BBQ Chicken Pizza,$24,"BBQ sauce, mozzarella, chicken, bacon, onion"
+Lunch,Seafood Pizza,$26,"Tomato, mozzarella, prawns, calamari, mussels"
+Lunch,Spaghetti Bolognese,$22,"Slow-cooked beef ragu, parmesan"
+Lunch,Spaghetti Carbonara,$24,"Egg, pancetta, parmesan, black pepper"
+Lunch,Penne Arrabbiata,$20,"Spicy tomato sauce, garlic, basil"
+Lunch,Fettuccine Alfredo,$22,"Cream sauce, parmesan"
+Lunch,Gnocchi al Pesto,$23,"Homemade gnocchi, basil pesto, parmesan"
+Lunch,Lasagne,$24,"Beef ragu, bechamel, parmesan"
+Lunch,Caesar Salad,$18,"Cos lettuce, bacon, croutons, parmesan, caesar dressing"
+Lunch,Greek Salad,$17,"Tomato, cucumber, olives, feta, red onion, oregano"
+Lunch,Soup of the Day,$12,Ask staff for today's selection
+Lunch,Garlic Bread,$7,
+Lunch,Garlic Bread with Cheese,$9,
+Lunch,Bruschetta,$14,"Tomato, basil, garlic, olive oil on sourdough"
+Lunch,Arancini (3 pcs),$14,"Risotto balls, mozzarella, tomato sauce"
+Lunch,Calamari Fritti,$16,"Fried calamari, aioli, lemon"
+Lunch,Bambinos Margherita,$12,Kids margherita pizza
+Lunch,Bambinos Pasta,$12,Kids spaghetti bolognese
+Lunch,Bambinos Fish & Chips,$12,Kids crumbed fish and chips
+Lunch,Bambinos Nuggets & Chips,$12,Kids chicken nuggets and chips
+Dinner,Margherita Pizza,$22,"Tomato, mozzarella, fresh basil"
+Dinner,Napoli Pizza,$25,"Tomato, mozzarella, anchovies, olives, capers"
+Dinner,Prosciutto Pizza,$28,"Tomato, mozzarella, prosciutto, rocket, shaved parmesan"
+Dinner,Diavola Pizza,$26,"Tomato, mozzarella, spicy salami, fresh chilli"
+Dinner,Vegetariana Pizza,$25,"Tomato, mozzarella, capsicum, eggplant, zucchini, olives"
+Dinner,Quattro Formaggi Pizza,$26,"Mozzarella, gorgonzola, parmesan, ricotta"
+Dinner,BBQ Chicken Pizza,$27,"BBQ sauce, mozzarella, chicken, bacon, onion"
+Dinner,Seafood Pizza,$30,"Tomato, mozzarella, prawns, calamari, mussels"
+Dinner,Truffle Pizza,$32,"Truffle oil, mozzarella, mushroom, parmesan, rocket"
+Dinner,Spaghetti Bolognese,$26,"Slow-cooked beef ragu, parmesan"
+Dinner,Spaghetti Carbonara,$28,"Egg, pancetta, parmesan, black pepper"
+Dinner,Penne Arrabbiata,$23,"Spicy tomato sauce, garlic, basil"
+Dinner,Fettuccine Alfredo,$25,"Cream sauce, parmesan"
+Dinner,Gnocchi al Pesto,$26,"Homemade gnocchi, basil pesto, parmesan"
+Dinner,Lasagne,$28,"Beef ragu, bechamel, parmesan"
+Dinner,Linguine ai Frutti di Mare,$34,"Prawns, calamari, mussels, cherry tomato, white wine, garlic"
+Dinner,Risotto ai Funghi,$28,"Mixed mushrooms, parmesan, white wine, truffle oil"
+Dinner,Risotto ai Gamberi,$32,"Prawns, cherry tomato, white wine, garlic, parsley"
+Dinner,Chicken Parmigiana,$30,"Crumbed chicken, napoli sauce, mozzarella, chips, salad"
+Dinner,Chicken Scaloppine,$32,"Pan-fried chicken, lemon, capers, white wine sauce"
+Dinner,Veal Scaloppine,$36,"Pan-fried veal, lemon, capers, white wine sauce"
+Dinner,Lamb Cutlets,$38,"Grilled lamb cutlets, rosemary, garlic, chips, salad"
+Dinner,Eye Fillet Steak 250g,$45,"Choice of sauce, chips, salad"
+Dinner,Grilled Salmon,$36,"Atlantic salmon, lemon butter sauce, seasonal vegetables"
+Dinner,Barramundi,$34,"Grilled barramundi, capers, lemon, seasonal vegetables"
+Dinner,Prawn Skewers,$30,"Grilled prawns, garlic, chilli, lemon, salad"
+Dinner,Caesar Salad,$20,"Cos lettuce, bacon, croutons, parmesan, caesar dressing"
+Dinner,Greek Salad,$19,"Tomato, cucumber, olives, feta, red onion, oregano"
+Dinner,Caprese Salad,$18,"Buffalo mozzarella, tomato, fresh basil, olive oil"
+Dinner,Garlic Bread,$8,
+Dinner,Garlic Bread with Cheese,$10,
+Dinner,Bruschetta,$15,"Tomato, basil, garlic, olive oil on sourdough"
+Dinner,Arancini (3 pcs),$16,"Risotto balls, mozzarella, tomato sauce"
+Dinner,Calamari Fritti,$18,"Fried calamari, aioli, lemon"
+Dinner,Prawn Cocktail,$20,"Prawns, lettuce, cocktail sauce"
+Dinner,Antipasto Plate,$28,"Selection of cured meats, cheeses, olives, pickles"
+Dinner,Oysters Natural (6 pcs),$24,"Natural oysters, lemon, mignonette"
+Dinner,Oysters Kilpatrick (6 pcs),$26,"Oysters, bacon, worcestershire sauce"
+Dinner,Scallops (6 pcs),$28,"Pan-seared scallops, cauliflower puree, pancetta"
+Dinner,Tiramisu,$14,Classic Italian tiramisu
+Dinner,Panna Cotta,$13,"Vanilla panna cotta, berry coulis"
+Dinner,Cannoli (3 pcs),$12,"Sicilian cannoli, ricotta, chocolate chips"
+Dinner,Gelato (2 scoops),$10,Ask staff for today's flavours
+Dinner,Chocolate Lava Cake,$14,"Warm chocolate cake, vanilla gelato"
+Dinner,Affogato,$12,"Vanilla gelato, espresso shot"
+Dinner,House Red Wine,$10,Glass
+Dinner,House White Wine,$10,Glass
+Dinner,House Prosecco,$12,Glass
+Dinner,Peroni,$9,330ml bottle
+Dinner,Corona,$9,330ml bottle
+Dinner,James Boags,$9,330ml bottle
+Dinner,Carlton Dry,$8,330ml bottle
+Dinner,Asahi,$10,330ml bottle
+Dinner,Chips,$8,"Seasoned chips, aioli"
+Dinner,Sweet Potato Fries,$10,"Sweet potato fries, aioli"
+Dinner,Onion Rings,$9,"Crispy onion rings, aioli"
+Dinner,Mixed Leaves Salad,$10,"Mixed greens, vinaigrette"
+Dinner,Steamed Vegetables,$9,Seasonal vegetables
+Dinner,Mashed Potato,$8,Creamy mashed potato
+Dinner,Sauce - Mushroom,$4,
+Dinner,Sauce - Pepper,$4,
+Dinner,Sauce - Dianne,$4,
+Dinner,Sauce - Gravy,$4,

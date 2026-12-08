@@ -1,0 +1,8 @@
+PAYMENT_STATE
+| From State | To State | Trigger | Validation Required |
+|------------|----------|---------|---------------------|
+| CREATED |PAYMENT_PENDING | Order submitted | Items available |
+| PAYMENT_PENDING | PAYMENT_CONFIRMED | Payment received | Payment ID exists |
+| PAYMENT_PENDING | CANCELLED | Timeout or request | None |
+| PAYMENT_CONFIRMED | CANCELLED | Staff cancels | Refund initiated |
+| * (any paid state) | REFUNDED | Refund request | Payment ID exists |

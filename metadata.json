@@ -1,0 +1,7 @@
+{
+  "name": "A Slice Of Napoli",
+  "description": "A high-performance conversational ordering app for A Slice Of Napoli pizza truck, featuring Gemini 2.5 Live API integration, hierarchical menu selection, and WhatsApp/Phone integration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
